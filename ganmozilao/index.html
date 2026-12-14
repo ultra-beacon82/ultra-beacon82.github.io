@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>干妺子_干妺子精品熟食推荐_干妺子餐饮加盟与门店</title>
+<meta name="description" content="干妺子主打秘制卤味与手作熟食，覆盖干妺子卤味、干妺子酱货、干妺子凉拌菜等产品线，提供干妺子餐饮加盟咨询、门店口味点评与购买指南，让每一口都卤香十足。">
+<meta name="keywords" content="干妺子,干妺子卤味,干妺子熟食,干妺子加盟,干妺子门店">
+<link rel="canonical" href="https://www.ganmeizi.example/">
+<meta property="og:title" content="干妺子_干妺子精品熟食推荐_干妺子餐饮加盟与门店">
+<meta property="og:description" content="干妺子手工卤味与熟食品牌，鲜香入味、现卤现卖，附门店口味点评与加盟咨询。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#B8372E;
+  --brand-dark:#8C231C;
+  --accent:#E0A63C;
+  --ink:#22201E;
+  --ink-soft:#57504B;
+  --line:#E5DCD3;
+  --paper:#FBF7F2;
+  --paper-2:#F3EAE0;
+  --white:#fff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(34,32,30,.10);
+  --shadow-sm:0 4px 14px rgba(34,32,30,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,Sans-Serif;
+  color:var(--ink);background:var(--paper);line-height:1.75;font-size:1rem;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.75rem,4.6vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(251,247,242,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;color:var(--brand-dark);letter-spacing:1px}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;box-shadow:var(--shadow-sm);
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{font-size:.95rem;color:var(--ink-soft);padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:.5rem 1.1rem;border-radius:999px;
+  border-bottom:none!important;font-weight:600;box-shadow:var(--shadow-sm);transition:.2s
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;
+}
+.menu-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#FDF3E7 0%,#F8E3D2 55%,#F3D6C4 100%)}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,166,60,.28),transparent 70%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4.2rem) 0;position:relative;z-index:1;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(184,55,46,.1);color:var(--brand-dark);
+  font-size:.85rem;font-weight:600;padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--brand);display:inline-block}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.6rem;border-radius:999px;
+  font-weight:700;font-size:.98rem;cursor:pointer;border:2px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(184,55,46,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-10px;background:#fff;border-radius:16px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;font-size:.85rem;
+}
+.hero-badge strong{display:block;font-size:1.25rem;color:var(--brand-dark);line-height:1.1}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed rgba(140,35,28,.28)}
+.hero-stats div strong{display:block;font-size:1.55rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.8rem,6vw,4.8rem) 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.eyebrow{font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:.5rem}
+.section-head p{color:var(--ink-soft)}
+.alt{background:var(--paper-2)}
+.alt-2{background:#fff}
+
+/* ---------- Filter + Cards ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.8rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;min-width:min(320px,100%);box-shadow:var(--shadow-sm)}
+.search-box input{border:none;background:none;outline:none;font-size:.95rem;flex:1;color:var(--ink);font-family:inherit;min-width:0}
+.search-box svg{flex:none;color:var(--brand)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e8c3b9}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--paper-2)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{font-size:.8rem;color:#8a7f76;display:flex;gap:.8rem;flex-wrap:wrap}
+.card-actions{display:flex;align-items:center;gap:.6rem;padding-top:.3rem;border-top:1px dashed var(--line);margin-top:.5rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:none;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#FDECEA;border-color:var(--brand);color:var(--brand);font-weight:700}
+.icon-btn.saved{background:#FFF6E4;border-color:var(--accent);color:#9A6B12;font-weight:700}
+.empty-note{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-note.show{display:block}
+
+/* ---------- Story / about ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;display:grid;gap:.9rem;margin-top:1.2rem}
+.feature-list li{display:flex;gap:.75rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.feature-list b{color:var(--ink)}
+.feature-list .dot{
+  flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.25rem;
+}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);position:relative;transition:.25s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);font-size:2rem;font-weight:800;color:#EADBD0;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{margin-bottom:.35rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);flex:none;font-weight:400}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-soft)}
+
+/* ---------- Reviews ---------- */
+.reviews{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.review .stars{color:var(--accent);letter-spacing:2px;font-size:.9rem}
+.review p{font-size:.93rem;color:var(--ink-soft);margin:.6rem 0 1rem}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.85rem;font-weight:700}
+.avatar{width:2.1rem;height:2.1rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand));color:#fff;display:grid;place-items:center;font-size:.85rem}
+
+/* ---------- Join ---------- */
+.join-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.join-card{background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line)}
+.join-card .num{font-size:1.9rem;font-weight:800;color:var(--brand-dark);line-height:1.1}
+.join-card p{margin:.5rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+.cta-band{
+  background:linear-gradient(130deg,var(--brand-dark),var(--brand) 60%,#C9543F);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:flex;flex-wrap:wrap;
+  gap:1.5rem;align-items:center;justify-content:space-between;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;max-width:34rem}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#FFE9C7;transform:translateY(-2px)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#241F1C;color:#D9CFC6;padding:3rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#D9CFC6;transition:.2s}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.5rem}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9E938A;font-size:.82rem;
+}
+
+/* ---------- Toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:#241F1C;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:var(--paper);border-bottom:1px solid var(--line);padding:.5rem 5vw 1rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:24rem}
+  .nav-links a{padding:.75rem 0;border-bottom:1px solid var(--line);border-radius:0}
+  .nav-cta{margin-top:.7rem;text-align:center;border-bottom:none}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.3rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{text-align:center;justify-content:center}
+  .cta-band p{max-width:none}
+  .hero-badge{left:.3rem;padding:.55rem .8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="干妺子首页">
+        <span class="mark">妺</span>干妺子
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products">招牌产品</a></li>
+        <li><a href="#craft">卤艺工艺</a></li>
+        <li><a href="#stores">门店口味</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="nav-cta">加盟咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag"><i></i>现卤现卖 · 每日清晨第一锅</span>
+        <h1 id="hero-title">干妺子，<span>老卤慢熬</span>的那一口好味道</h1>
+        <p class="hero-lead">
+          干妺子专注中式卤味与手作熟食，坚持香料现配、小火慢炖、当日售卖。从卤鸭脖、酱牛肉到凉拌时蔬，
+          干妺子用一份踏实的火候，把街坊熟悉的味道留在每一口里。无论是日常下饭、朋友小聚，还是门店选品，
+          都能在干妺子的产品清单里找到合适的那一道。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看招牌产品</a>
+          <a class="btn btn-ghost" href="#join">加盟与门店</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18+</strong><span>年卤制经验沉淀</span></div>
+          <div><strong>26</strong><span>种香辛料配比</span></div>
+          <div><strong>120+</strong><span>家合作门店</span></div>
+          <div><strong>4.8</strong><span>门店口味评分</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1625938145744-e38f7a1a6e79?auto=format&fit=crop&w=1000&q=70"
+             alt="干妺子门店刚出锅的卤味熟食，整齐摆放在不锈钢托盘上" loading="eager" width="1000" height="750">
+        <div class="hero-badge">
+          <strong>6h</strong>
+          <span>干妺子老卤<br>每日慢炖时长</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="alt-2" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Signature Menu</div>
+        <h2 id="products-title">干妺子招牌产品与选购指南</h2>
+        <p>
+          干妺子的产品线围绕“卤、酱、拌、熏”四类展开，覆盖休闲零食、家庭餐桌与礼品组合三种场景。
+          下面的清单列出了常驻与季节限定产品，可以用关键词搜索，也可以按品类标签筛选，快速找到你想要的干妺子味道。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input type="search" id="productSearch" placeholder="搜索干妺子卤味、酱货、凉拌菜……" aria-label="搜索产品">
+        </label>
+        <div class="tags" id="tagFilter" role="group" aria-label="产品分类筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="卤味" type="button">卤味</button>
+          <button class="tag" data-tag="酱货" type="button">酱货</button>
+          <button class="tag" data-tag="凉拌" type="button">凉拌</button>
+          <button class="tag" data-tag="礼盒" type="button">礼盒</button>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid">
+        <article class="card" data-tag="卤味" data-name="干妺子老卤鸭脖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=70"
+                 alt="干妺子老卤鸭脖，色泽红亮，切段装盘" loading="lazy" width="800" height="500">
+            <span class="card-tag">招牌</span>
+          </div>
+          <div class="card-body">
+            <h3>干妺子老卤鸭脖</h3>
+            <p>选用当日鲜鸭脖，用干妺子老卤卤足六小时，肉质紧实带嚼劲，辣度可分微辣到重辣，是佐餐与追剧都合适的一味。</p>
+            <div class="card-meta"><span>现卤现卖</span><span>微辣 / 中辣 / 重辣</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <span aria-hidden="true">♥</span><span class="like-count">128</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="酱货" data-name="干妺子酱牛肉">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=800&q=70"
+                 alt="干妺子酱牛肉切片，纹理清晰，配一碟蘸水" loading="lazy" width="800" height="500">
+            <span class="card-tag">人气</span>
+          </div>
+          <div class="card-body">
+            <h3>干妺子酱牛肉</h3>
+            <p>整块牛腱子冷水焯透后再入酱汤，切片不散、入口咸香回甘，是干妺子家庭餐桌复购率最高的产品之一。</p>
+            <div class="card-meta"><span>整块酱制</span><span>适合凉拌与夹馍</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <span aria-hidden="true">♥</span><span class="like-count">96</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="卤味" data-name="干妺子卤香鸡爪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=70"
+                 alt="干妺子卤香鸡爪堆放在白瓷碗中，表面油润发亮" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>干妺子卤香鸡爪</h3>
+            <p>去腥彻底、胶质饱满，卤到骨缝都入味。干妺子坚持当天卤当天卖完，隔夜不出柜，保证每一只爪子的弹润口感。</p>
+            <div class="card-meta"><span>胶原丰富</span><span>当日售完为止</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <span aria-hidden="true">♥</span><span class="like-count">74</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="凉拌" data-name="干妺子时蔬凉拌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70"
+                 alt="干妺子时蔬凉拌拼盘，黄瓜木耳与豆皮拌匀" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>干妺子时蔬凉拌</h3>
+            <p>以干妺子自制拌汁打底，配木耳、豆皮、花生与时令蔬菜，清爽解腻，适合搭配卤味一起上桌。</p>
+            <div class="card-meta"><span>现拌现出</span><span>低油清爽</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <span aria-hidden="true">♥</span><span class="like-count">58</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="卤味" data-name="干妺子熏豆干">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=70"
+                 alt="干妺子熏豆干切成条状，表面带有淡淡烟熏色" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>干妺子熏豆干</h3>
+            <p>先卤后熏，豆香与烟熏味层层叠加，口感扎实有弹性，是干妺子素食线里最受欢迎的一款。</p>
+            <div class="card-meta"><span>先卤后熏</span><span>素食可选</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <span aria-hidden="true">♥</span><span class="like-count">41</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="礼盒" data-name="干妺子节日礼盒">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=800&q=70"
+                 alt="干妺子节日卤味礼盒，内含鸭脖、酱牛肉与凉拌料包" loading="lazy" width="800" height="500">
+            <span class="card-tag">限定</span>
+          </div>
+          <div class="card-body">
+            <h3>干妺子节日礼盒</h3>
+            <p>把干妺子经典卤味与酱货组合成盒，附赠拌汁小包与食用说明，走亲访友或公司福利都体面。</p>
+            <div class="card-meta"><span>组合装</span><span>支持团购定制</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <span aria-hidden="true">♥</span><span class="like-count">63</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的干妺子产品，换个关键词试试，或点击“全部”查看完整清单。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow">The Craft</div>
+        <h2 id="craft-title">干妺子的卤艺：香料、火候与时间</h2>
+        <p>
+          干妺子相信，卤味的差别不在复杂，而在细节。香料配比要稳定，火候要像呼吸一样均匀，老卤要每天养护。
+          门店每天清晨开始备料，先焯后卤，卤毕静置入味，再按品类分温保存，尽量让出品保持一致。
+        </p>
+        <ul class="feature-list">
+          <li><span class="dot">1</span><span><b>香料现配：</b>干妺子以八角、桂皮、草果、丁香等 26 种香辛料按比例现配，每批都记录日期与克重。</span></li>
+          <li><span class="dot">2</span><span><b>老卤养护：</b>老卤每日撇浮沫、补鲜汤，夏季加冰保鲜，冬季小火温养，避免一味到底。</span></li>
+          <li><span class="dot">3</span><span><b>分锅卤制：</b>禽类、畜类、豆制品分锅处理，避免串味，也让干妺子每一类产品保持独立风味。</span></li>
+          <li><span class="dot">4</span><span><b>当日售完：</b>干妺子门店不做隔夜复卖，闭店前按需少量补卤，保证顾客买到的都是新鲜出品。</span></li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=70"
+           alt="干妺子后厨中正在慢炖的老卤汤锅，香料与汤汁翻涌" loading="lazy" width="900" height="720">
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section class="alt" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How It Works</div>
+        <h2 id="steps-title">从选料上桌，干妺子只做四件事</h2>
+        <p>把流程讲清楚，顾客才吃得放心。干妺子把每个环节都写在门店可见的位置，也欢迎到店参观后厨操作。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选料</h3>
+          <p>对接固定供应商，食材当天到店验收，不达标直接退，不用调料掩盖原料问题。</p>
+        </article>
+        <article class="step">
+          <h3>焯净</h3>
+          <p>冷水下锅、分次焯水，去掉血沫与腥味，为后面吸味打好基础。</p>
+        </article>
+        <article class="step">
+          <h3>慢卤</h3>
+          <p>按品类控制火候，干妺子老卤小火慢炖，让香料滋味逐步渗入纤维。</p>
+        </article>
+        <article class="step">
+          <h3>出品</h3>
+          <p>静置入味后分温保存，按份称重，搭配自制拌汁与清晰食用提示。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stores & reviews -->
+  <section id="stores" class="alt-2" aria-labelledby="stores-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Store Notes</div>
+        <h2 id="stores-title">干妺子门店与顾客口味点评</h2>
+        <p>
+          干妺子的门店大多开在社区与街区沿线，方便居民下班顺手带走一份。下面整理了几家代表性门店的口味反馈，
+          也欢迎你在店里投递意见，干妺子会把每条建议带到下一批调味的讨论中。
+        </p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>常买干妺子的酱牛肉和卤鸭脖，切片匀称、咸淡刚好，孩子也能吃。店员会提醒当天卖完不再补，这点很实在。</p>
+          <div class="who"><span class="avatar">陈</span>陈女士 · 社区店常客</div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>公司团建订了干妺子礼盒，卤味和凉拌都分开装，第二次加热也还有味道，同事问我在哪买的。</p>
+          <div class="who"><span class="avatar">周</span>周先生 · 企业采购</div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分 4 分">★★★★☆</div>
+          <p>干妺子的熏豆干第一次吃就爱上，烟熏味不抢豆香。唯一希望辣度可以再细分一点，喜欢微辣的朋友会更方便。</p>
+          <div class="who"><span class="avatar">林</span>林女士 · 街区店顾客</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Partnership</div>
+        <h2 id="join-title">干妺子餐饮加盟与门店合作</h2>
+        <p>
+          干妺子为合作门店提供标准化操作手册、香料统一配送与开业带训，帮助没有餐饮经验的人也能把卤味做稳。
+          我们更看重门店与所在街区的匹配度，而不是单纯追求数量。
+        </p>
+      </div>
+      <div class="join-grid">
+        <div class="join-card">
+          <div class="num">7–15</div>
+          <p>门店面积建议，社区临街或商场外街均可，前厅后厨动线清晰。</p>
+        </div>
+        <div class="join-card">
+          <div class="num">3</div>
+          <p>人即可完成日常运转，早班备卤、晚班收档，节奏轻松可控。</p>
+        </div>
+        <div class="join-card">
+          <div class="num">14</div>
+          <p>天开业带训周期，从香料识别到卤锅养护逐项过关。</p>
+        </div>
+        <div class="join-card">
+          <div class="num">12</div>
+          <p>个月门店回访，干妺子区域督导上门复盘口味与损耗。</p>
+        </div>
+      </div>
+      <div class="cta-band" style="margin-top:2rem">
+        <div>
+          <h2>想把干妺子开在你家附近？</h2>
+          <p>留下你的城市与意向铺位，干妺子招商顾问会在三个工作日内回电，提供选品建议与前期测算。</p>
+        </div>
+        <button class="btn" id="joinBtn" type="button">获取加盟资料</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faq-title">关于干妺子的常见问题</h2>
+        <p>把顾客和伙伴最常问的几个问题放在这里，读起来更快，也减少来回沟通的成本。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">干妺子的卤味能保存多久？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>干妺子产品均为当日出品，熟食建议当天食用。若需存放，冷藏一般不超过 24 小时，再次食用前充分加热，凉拌类尽量不放夜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">干妺子辣度能不能调整？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>可以。干妺子主打品类提供微辣、中辣、重辣三档，也支持不加辣的原味卤，需要在购买时提前告知门店。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有餐饮经验可以加盟干妺子吗？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>可以。干妺子提供 14 天带训与标准操作手册，重点把香料配比、卤锅养护与出品分量讲透，开业后还有定期回访。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">干妺子礼盒可以按企业需求定制吗？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>支持。可按预算调整卤味与酱货的组合比例，也可印制企业标识卡片，团购数量较多时建议提前一周沟通排产。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">干妺子的老卤是怎么维护的？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>干妺子每日撇除浮沫、补充新汤并记录养护时间，夏季加冰控温、冬季小火温养，避免长时间高温熬煮导致卤色发暗。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>干妺子</h3>
+        <p>干妺子是一个专注中式卤味与手作熟食的餐饮品牌，以老卤慢炖、当日出品为基本原则，服务社区门店与家庭餐桌。</p>
+      </div>
+      <div>
+        <h3>产品线</h3>
+        <ul>
+          <li><a href="#products">干妺子卤味</a></li>
+          <li><a href="#products">干妺子酱货</a></li>
+          <li><a href="#products">干妺子凉拌</a></li>
+          <li><a href="#products">干妺子礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#craft">干妺子卤艺工艺</a></li>
+          <li><a href="#stores">干妺子门店口碑</a></li>
+          <li><a href="#faq">干妺子常见问题</a></li>
+          <li><a href="#join">干妺子加盟合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>加盟咨询：400-800-0000</li>
+          <li>客服时段：09:00–18:00</li>
+          <li>邮箱：hello@ganmeizi.example</li>
+          <li>地址：淮安路 88 号干妺子总部</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 干妺子食品有限公司 保留所有权利</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "干妺子",
+  "alternateName": "干妺子卤味",
+  "description": "干妺子专注中式卤味与手作熟食，提供卤味、酱货、凉拌与礼盒产品，并支持餐饮加盟与门店合作。",
+  "url": "https://www.ganmeizi.example/",
+  "logo": "https://www.ganmeizi.example/logo.png",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://www.ganmeizi.example/news",
+    "https://www.ganmeizi.example/join"
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "Product",
+      "name": "干妺子老卤鸭脖",
+      "category": "卤味熟食"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "干妺子品牌官网",
+  "url": "https://www.ganmeizi.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.ganmeizi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 搜索 + 标签筛选 */
+  var search = document.getElementById('productSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagFilter .tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  search.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞 / 收藏 状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.classList.toggle('liked', !pressed);
+      countEl.textContent = pressed ? (n - 1) : (n + 1);
+      showToast(pressed ? '已取消点赞' : '感谢你的点赞，干妺子会继续加油');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!saved));
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已收藏该产品，可随时回看');
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 加盟咨询入口提示 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('已记录你的咨询意向，招商顾问将尽快联系');
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
